@@ -1,0 +1,14 @@
+Step 2: Understand the possible reasons
+Result	Meaning
+No output from git diff	No file-content differences
+No output from git log	No new commits in master compared with main
+Different commit histories	Branches may have unrelated histories
+Files appear in diff	There are changes to compare
+Step 3: Don't merge yet
+Send me the output of these three commands.
+
+I'll identify whether:
+- Your branches have identical content.
+- Your branches have unrelated histories.
+- Your master commits need to be merged into main.
+Important: Don't delete either branch or use force push yet. We can resolve this safely.
