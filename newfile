@@ -1,0 +1,2 @@
+REMEMBER: fetch = check what's new without touching your code. pull = fetch + merge
+immediately. When unsure, fetch first and review with git log main..origin/main.
